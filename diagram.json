@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 29.4, "left": 47.4, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -329.8,
+      "left": 76.8,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn2",
+      "top": -329.8,
+      "left": 163.2,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn3",
+      "top": -329.8,
+      "left": 249.6,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn4",
+      "top": -253,
+      "left": 76.8,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn5",
+      "top": -253,
+      "left": 163.2,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn6",
+      "top": -253,
+      "left": 249.6,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn7",
+      "top": -185.8,
+      "left": 76.8,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn8",
+      "top": -185.8,
+      "left": 163.2,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn9",
+      "top": -185.8,
+      "left": 249.6,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn10",
+      "top": -109,
+      "left": 76.8,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn11",
+      "top": -109,
+      "left": 163.2,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn12",
+      "top": -109,
+      "left": 249.6,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd1",
+      "top": -41.6,
+      "left": -292,
+      "attrs": { "pins": "i2c" }
+    },
+    { "type": "wokwi-led", "id": "led1", "top": 15.6, "left": 378.2, "attrs": { "color": "red" } },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 128.75,
+      "left": 412.8,
+      "rotate": 90,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-ntc-temperature-sensor",
+      "id": "ntc1",
+      "top": 328.6,
+      "left": 268.8,
+      "rotate": 180,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [ "btn3:2.r", "btn6:2.r", "magenta", [ "h29", "v77" ] ],
+    [ "btn6:2.r", "btn9:2.r", "magenta", [ "h29", "v67.4" ] ],
+    [ "btn9:2.r", "btn12:2.r", "magenta", [ "h29", "v77" ] ],
+    [ "btn12:2.r", "uno:6", "magenta", [ "h29", "v86.6", "h-99.7" ] ],
+    [ "btn6:1.l", "btn5:1.r", "#8f4814", [ "h0" ] ],
+    [ "btn3:1.l", "btn2:1.r", "green", [ "h0" ] ],
+    [ "btn9:1.l", "btn8:1.r", "orange", [ "h0" ] ],
+    [ "btn12:1.l", "btn11:1.r", "blue", [ "h0" ] ],
+    [ "btn2:2.r", "btn5:2.r", "gold", [ "h0" ] ],
+    [ "btn5:2.r", "btn8:2.r", "gold", [ "h0" ] ],
+    [ "btn8:2.r", "btn11:2.r", "gold", [ "h0" ] ],
+    [ "btn11:2.r", "uno:7", "gold", [ "h0" ] ],
+    [ "btn5:1.l", "btn4:1.r", "#8f4814", [ "h0" ] ],
+    [ "btn2:1.l", "btn1:1.r", "green", [ "h0" ] ],
+    [ "btn8:1.l", "btn7:1.r", "orange", [ "h0" ] ],
+    [ "btn11:1.l", "btn10:1.r", "blue", [ "h0" ] ],
+    [ "btn1:2.r", "btn4:2.r", "red", [ "h0" ] ],
+    [ "btn4:2.r", "btn7:2.r", "red", [ "h0" ] ],
+    [ "btn7:2.r", "btn10:2.r", "red", [ "h0" ] ],
+    [ "btn10:2.r", "uno:8", "red", [ "h0.2", "v77", "h76.8" ] ],
+    [ "uno:9", "btn10:1.l", "blue", [ "v-28.8", "h-76", "v-67.2", "h-96", "v-38.4", "h9.6" ] ],
+    [ "uno:10", "btn7:1.l", "orange", [ "v-19.2", "h-76.1", "v-67.2", "h-96", "v-124.8" ] ],
+    [ "uno:11", "btn4:1.l", "#8f4814", [ "v-9.6", "h-76.2", "v-67.2", "h-96", "v-192" ] ],
+    [ "uno:12", "btn1:1.l", "green", [ "v-9.6", "h-76.3", "v-57.6", "h-96", "v-230.4" ] ],
+    [ "uno:GND.2", "lcd1:GND", "black", [ "v57.5", "h-312.9", "v48", "h-211.2", "v-307.2" ] ],
+    [ "uno:VIN", "lcd1:VCC", "red", [ "v47.9", "h-533.5", "v-240.1" ] ],
+    [ "uno:A4.2", "lcd1:SDA", "green", [ "v124.8", "h-499.6", "v-153.6", "h67.2" ] ],
+    [ "uno:A5.2", "lcd1:SCL", "blue", [ "v115.2", "h-470.4", "v-134.4" ] ],
+    [ "led1:A", "r1:1", "green", [ "v38.4", "h38.95" ] ],
+    [ "r1:2", "uno:4", "green", [ "h-96.55", "v-144.35", "h-76.8" ] ],
+    [ "led1:C", "uno:GND.3", "green", [ "v220.8", "h-124.4" ] ],
+    [ "ntc1:VCC", "uno:VIN", "red", [ "h0" ] ],
+    [ "ntc1:GND", "uno:GND.2", "black", [ "h0" ] ],
+    [ "ntc1:OUT", "uno:A0", "green", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
